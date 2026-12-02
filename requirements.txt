@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+openai-agents
+mcp>=1.9,<2
+python-dotenv
+pytest
+httpx
